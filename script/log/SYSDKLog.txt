@@ -1,0 +1,78 @@
+/***********************************
+App start up.
+************************************/
+2026-01-27 13:53:10 INFO  128358168611008 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:189:FindDevice In
+2026-01-27 13:53:10 ERROR 128358168611008 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/UVC/SYCommunicateManagerImplUVC.cpp:78:uvc_find_device error:-4
+2026-01-27 13:53:10 DEBUG 128358168611008 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:127.0.0.1
+2026-01-27 13:53:13 DEBUG 128358168611008 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:192.168.1.213
+2026-01-27 13:53:16 DEBUG 128358168611008 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:172.18.0.1
+2026-01-27 13:53:19 DEBUG 128358168611008 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:172.17.0.1
+2026-01-27 13:53:22 INFO  128358168611008 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:222:FindDevice Out result: 0
+/***********************************
+App clean up.
+************************************/
+/***********************************
+App start up.
+************************************/
+2026-01-27 13:57:51 INFO  135989483305152 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:189:FindDevice In
+2026-01-27 13:57:51 ERROR 135989483305152 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/UVC/SYCommunicateManagerImplUVC.cpp:78:uvc_find_device error:-4
+2026-01-27 13:57:51 DEBUG 135989483305152 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:127.0.0.1
+2026-01-27 13:57:54 DEBUG 135989483305152 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:192.168.1.213
+2026-01-27 13:57:57 DEBUG 135989483305152 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:172.18.0.1
+2026-01-27 13:58:00 DEBUG 135989483305152 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:172.17.0.1
+2026-01-27 13:58:03 INFO  135989483305152 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:222:FindDevice Out result: 0
+/***********************************
+App clean up.
+************************************/
+/***********************************
+App start up.
+************************************/
+2026-01-27 13:58:41 INFO  140641611671744 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:189:FindDevice In
+2026-01-27 13:58:41 ERROR 140641611671744 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/UVC/SYCommunicateManagerImplUVC.cpp:78:uvc_find_device error:-4
+2026-01-27 13:58:41 DEBUG 140641611671744 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:127.0.0.1
+2026-01-27 13:58:44 DEBUG 140641611671744 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:192.168.1.213
+2026-01-27 13:58:47 DEBUG 140641611671744 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:172.18.0.1
+2026-01-27 13:58:50 DEBUG 140641611671744 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:172.17.0.1
+2026-01-27 13:58:53 INFO  140641611671744 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:222:FindDevice Out result: 0
+/***********************************
+App clean up.
+************************************/
+/***********************************
+App start up.
+************************************/
+2026-03-26 11:43:35 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:189:FindDevice In
+2026-03-26 11:43:36 ERROR 140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/UVC/SYCommunicateManagerImplUVC.cpp:78:uvc_find_device error:-4
+2026-03-26 11:43:36 ERROR 140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/sonix/SYCommunicateManagerImplSonix.cpp:214:nDev_index:41
+2026-03-26 11:43:36 DEBUG 140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:127.0.0.1
+2026-03-26 11:43:39 DEBUG 140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:192.168.1.213
+2026-03-26 11:43:42 DEBUG 140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:172.17.0.1
+2026-03-26 11:43:45 DEBUG 140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:172.18.0.1
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:222:FindDevice Out result: 0
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:189:FindDevice In
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:222:FindDevice Out result: 0
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:228:OpenDevice In, DeviceID:1 ,DeviceType:3
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:295:OpenDevice Out result: 0
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:1208:GetDeviceSN In, DeviceID:1
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:1228:GetDeviceSN Out result: 0
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:1208:GetDeviceSN In, DeviceID:1
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:1228:GetDeviceSN Out result: 0
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:1260:GetDeviceHWVersion In, DeviceID:1
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:1280:GetDeviceHWVersion Out result: 0
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:1260:GetDeviceHWVersion In, DeviceID:1
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:1280:GetDeviceHWVersion Out result: 0
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:2075:ParseConfiguration In, FileName:/home/dev/tofcs20_ws/install/synexens_ros2/share/synexens_ros2/camera_config/default.yaml
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:2178:ParseConfiguration Out result: 0
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:2075:ParseConfiguration In, FileName:/home/dev/tofcs20_ws/install/synexens_ros2/share/synexens_ros2/camera_config/default.yaml
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:2178:ParseConfiguration Out result: 0
+2026-03-26 11:43:48 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:2185:StartStreamingWithConfiguration In, DeviceID:1
+2026-03-26 11:43:50 INFO  140484777588928 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:2205:StartStreamingWithConfiguration Out result: 1
+2026-03-26 11:43:51 ERROR 140484439529024 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/CS20/SYDeviceCS20.cpp:837:PBDownload ReadRegister failed, index:0,addr:1048
+2026-03-26 11:43:51 ERROR 140484439529024 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/CS20/SYDeviceCS20.cpp:837:PBDownload ReadRegister failed, index:0,addr:1048
+2026-03-26 11:43:51 ERROR 140484439529024 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/CS20/SYDeviceCS20.cpp:837:PBDownload ReadRegister failed, index:0,addr:1048
+2026-03-26 11:43:51 ERROR 140484439529024 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/CS20/SYDeviceCS20.cpp:837:PBDownload ReadRegister failed, index:0,addr:1048
+2026-03-26 11:43:51 ERROR 140484439529024 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/CS20/SYDeviceCS20.cpp:837:PBDownload ReadRegister failed, index:0,addr:1048
+2026-03-26 11:43:51 ERROR 140484439529024 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/CS20/SYDeviceCS20.cpp:840:PBDownload failed, quit thread
+2026-03-26 11:43:51 INFO  140484439529024 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/CS20/SYDeviceCS20.cpp:926:PBDownloadThread out
+/***********************************
+App clean up.
+************************************/

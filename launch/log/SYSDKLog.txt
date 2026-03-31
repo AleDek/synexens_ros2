@@ -1,0 +1,13 @@
+/***********************************
+App start up.
+************************************/
+2026-01-27 13:47:30 INFO  140271779428544 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:189:FindDevice In
+2026-01-27 13:47:30 ERROR 140271779428544 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/UVC/SYCommunicateManagerImplUVC.cpp:78:uvc_find_device error:-4
+2026-01-27 13:47:30 DEBUG 140271779428544 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:127.0.0.1
+2026-01-27 13:47:33 DEBUG 140271779428544 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:192.168.1.213
+2026-01-27 13:47:36 DEBUG 140271779428544 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:172.18.0.1
+2026-01-27 13:47:39 DEBUG 140271779428544 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/communicate/TCP/SYCommunicateManagerImplTCP.cpp:256:UDP Find local IP:172.17.0.1
+2026-01-27 13:47:42 INFO  140271779428544 /home/yangsy/work/sdk/SYSDK4/SynexensSDK/src/device/SYDeviceManager.cpp:222:FindDevice Out result: 0
+/***********************************
+App clean up.
+************************************/
